@@ -1,0 +1,11 @@
+{
+  "name": "pdfripper",
+  "version": "1.0.0",
+  "description": "Convert PDFs to token-optimized Markdown for AI consumption using the pdfripper CLI.",
+  "author": {
+    "name": "Wayne Renbjor"
+  },
+  "homepage": "https://github.com/Wrenbjor/pdfripper",
+  "repository": "https://github.com/Wrenbjor/pdfripper-skill",
+  "keywords": ["pdf", "markdown", "llm", "rag", "tokens", "extraction"]
+}

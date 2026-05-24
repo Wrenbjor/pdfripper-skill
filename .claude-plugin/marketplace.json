@@ -1,0 +1,22 @@
+{
+  "name": "pdfripper-marketplace",
+  "version": "1.0.0",
+  "description": "Marketplace hosting the pdfripper plugin — PDF to LLM-optimized Markdown conversion.",
+  "owner": {
+    "name": "Wayne Renbjor",
+    "url": "https://github.com/Wrenbjor"
+  },
+  "plugins": [
+    {
+      "name": "pdfripper",
+      "source": "./plugins/pdfripper",
+      "description": "Convert PDFs to token-optimized Markdown for AI consumption. Text only, no images.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Wayne Renbjor"
+      },
+      "homepage": "https://github.com/Wrenbjor/pdfripper",
+      "keywords": ["pdf", "markdown", "llm", "rag", "tokens", "extraction"]
+    }
+  ]
+}
